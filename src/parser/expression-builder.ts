@@ -136,7 +136,7 @@ function _buildValueReal(val: Expr): IValue {
             if (!n) {
                 throw new Error('Unexpected parameter ref shape: ' + val.name);
             }
-            const idx = parseInt(n) - 1;
+            const idx = Number.parseInt(n) - 1;
             const p = getParameter(idx);
             if (!p) {
                 return new Evaluator(
