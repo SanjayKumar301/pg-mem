@@ -299,7 +299,6 @@ class TextType extends TypeBase<string> {
             case DataType.text:
             case DataType.citext:
                 return true;
-            case DataType.text:
             case DataType.uuid:
                 return true;
             case DataType.bool:
