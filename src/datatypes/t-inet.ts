@@ -42,7 +42,7 @@ export class INetType extends TypeBase<string> {
 function notByte(b: string) {
     return !b
         || b.length > 1 && b[0] === '0'
-        || parseInt(b, 10) > 255;
+        || Number.parseInt(b, 10) > 255;
 }
 
 function notMask(b: string) {
