@@ -582,7 +582,7 @@ export function parseTime(str: string): moment.Moment {
     if (!_) {
         throw new QueryError(`Invalid time format: ` + str);
     }
-    const ms = d ? parseFloat(d) * 1000 : undefined;
+    const ms = d ? Number.parseFloat(d) * 1000 : undefined;
     let ret: moment.Moment;
     if (c) {
         ret = moment.utc({
