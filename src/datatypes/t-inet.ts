@@ -48,5 +48,5 @@ function notByte(b: string) {
 function notMask(b: string) {
     return b
         && (b.length > 1 && b[0] === '0'
-            || parseInt(b, 10) > 32);
+            || Number.parseInt(b, 10) > 32);
 }
