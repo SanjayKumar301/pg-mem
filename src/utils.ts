@@ -532,7 +532,7 @@ function ver(v: string) {
     if (!v || !/^\d+(\.\d+)+$/.test(v)) {
         throw new Error('Invalid semver ' + v)
     }
-    return v.split(/\./g).map(x => parseInt(x, 10));
+    return v.split(/\./g).map(x => Number.parseInt(x, 10));
 }
 export function compareVersions(_a: string, _b: string): number {
     const a = ver(_a);
