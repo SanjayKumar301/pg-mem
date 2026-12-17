@@ -47,7 +47,7 @@ const paramsVisitor = astVisitor(() => ({
             throw new QueryError('Invalid parameter name');
         }
         _paramList ??= [];
-        const idx = parseInt(istr, 10) - 1;
+        const idx = Number.parseInt(istr, 10) - 1;
         if (_paramList!.find(p => p.index === idx)) {
             return;
         }
