@@ -561,7 +561,7 @@ export function intervalToSec(v: Interval) {
 export function parseRegClass(_reg: RegClass): QName | number {
     let reg = _reg;
     if (typeof reg === 'string' && /^\d+$/.test(reg)) {
-        reg = parseInt(reg);
+        reg = Number.parseInt(reg);
     }
     if (typeof reg === 'number') {
         return reg;
