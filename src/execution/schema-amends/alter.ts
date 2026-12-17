@@ -76,7 +76,7 @@ export class Alter extends ExecHelper implements _IStatementExecutor {
                 case 'rename constraint':
                     throw new NotSupported('rename constraint');
                 case 'add constraint':
-                    this; this.table.addConstraint(change.constraint, t);
+                    this.table.addConstraint(change.constraint, t);
                     break;
                 case 'owner':
                     // owner change statements are not supported.
