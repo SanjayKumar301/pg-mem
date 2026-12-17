@@ -595,7 +595,7 @@ export function parseTime(str: string): moment.Moment {
         if (d) {
             ret = moment.utc({
                 m: parseInt(a, 10),
-                s: parseInt(b, 10),
+                s: Number.parseInt(b, 10),
                 ms,
             });
         } else {
