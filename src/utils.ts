@@ -785,7 +785,7 @@ export class AsyncQueue {
     public enqueue(task: () => Promise<any>): void {
         this.queue.push(task);
         if (!this.processing) {
-            this.processQueue();
+            void this.processQueue();
         }
     }
 
